@@ -9,7 +9,7 @@ function setLanguage(lang,keepScroll=false){
     if(el.dataset.languageChoice===lang)el.setAttribute("aria-current","true");else el.removeAttribute("aria-current");
   });
   const title=document.querySelector('[data-copy="'+lang+'"] main h1');
-  if(title)document.title=lang==="en"?"Luma — "+title.textContent.trim():"Luma — "+title.textContent.trim();
+  if(title)document.title=lang==="en"?"Luma — "+title.innerText.replace(/\s+/g," ").trim():"Luma — "+title.innerText.replace(/\s+/g," ").trim();
   if(!keepScroll)window.scrollTo({top:0,behavior:"instant"});
 }
 setLanguage(selected,true);
