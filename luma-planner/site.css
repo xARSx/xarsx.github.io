@@ -1,0 +1,22 @@
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#16181f;--soft:#555c68;--blue:#065ac9;--line:#e4e6eb}
+body{margin:0;background:#f6f7fa;color:var(--ink);font:17px/1.6 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif}
+header,main,footer{max-width:1080px;margin:auto;padding:0 24px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding-block:20px}
+nav{display:flex;flex-wrap:wrap;gap:20px}
+a{color:var(--blue)}nav a{text-decoration:none;font-weight:600}a:focus-visible{outline:3px solid #2892ff;outline-offset:3px;border-radius:6px}
+.brand{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:700;color:var(--ink);text-decoration:none}
+h1,h2,h3{line-height:1.15;letter-spacing:-.015em;text-wrap:balance}
+.hero h1,.hero .title{font-size:clamp(34px,6vw,60px);margin:40px 0 16px;max-width:15ch;font-weight:700}
+.hero p{font-size:20px;color:var(--soft);max-width:56ch;margin:0 0 24px}
+.get{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;border-radius:14px;padding:15px 26px}.get:hover{background:#044aa8}
+.hero small{display:block;margin:12px 0 32px;color:var(--soft);font-size:15px}
+img.shot{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 24px 70px #10192f29}
+.points{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:8px 40px;margin:48px 0}
+.points h3{margin:16px 0 4px;font-size:20px}.points p{margin:0;color:var(--soft)}
+.data{background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 32px 24px;margin:48px 0}.data p{max-width:72ch}
+section[lang=en]{border-top:1px solid var(--line);margin-top:64px;padding-top:8px}
+.legal section{max-width:74ch;overflow-wrap:anywhere}.legal h1{font-size:32px;margin-top:32px}.legal h2{font-size:20px;margin:28px 0 6px}.legal p{margin:0 0 10px}
+footer{padding-block:40px;color:var(--soft);font-size:15px}
+
+.brand-mark{width:36px;height:36px;display:grid;place-items:center;background:linear-gradient(145deg,#2c85f5,#065ac9);color:#fff;border-radius:11px;font-weight:800;letter-spacing:-.03em}.hero small{background:#e8f1ff;border:1px solid #d5e4ff;padding:12px 16px;border-radius:10px;display:inline-block}
